@@ -508,5 +508,21 @@ const projectData = {
       download: "https://www.youtube.com/playlist?list=PLWEmDxSdfKWE",
       link2: "",
     },
+    {
+      title: "2026: Nasa Space Apps Challenge || FCEFyN",
+      description: "",
+      image: "img/events/2026_30.png",
+      award: "",
+      download: "https://www.spaceappschallenge.org/2026/find-a-team/catatech-vcp/?tab=project",
+      link2: "",
+    },
+    {
+      title: "2026: Coolest Projects Argentina || FCEFyN",
+      description: "",
+      image: "img/events/2026_29.png",
+      award: "Favorito App Móvil y Favorito Programación Avanzada",
+      download: "https://kiki2010.github.io/extrapaginas/coolestprojects/index.html",
+      link2: "",
+    },
   ]
 };
