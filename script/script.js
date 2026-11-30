@@ -2,6 +2,20 @@ const awardsData = [
   {
     "icon": "img/style/icon.png",
     "year": "2026",
+    "name": "WiFi Araña: Favorite Advanced programming",
+    "org": "Coolest Projects Argentina",
+    "link": "https://github.com/kiki2010/WiFi-Arana"
+  },
+  {
+    "icon": "img/style/icon.png",
+    "year": "2026",
+    "name": "MultiRisk: Favorite Mobile App",
+    "org": "Coolest Projects Argentina",
+    "link": "https://coolestprojects.coderdojo.ar/es-AR"
+  },
+  {
+    "icon": "img/style/icon.png",
+    "year": "2026",
     "name": "MultiRisk Finalist",
     "org": "Technovation",
     "link": "https://technovationchallenge.org/results/2026-season-results/"
